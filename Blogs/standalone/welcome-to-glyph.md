@@ -43,3 +43,4 @@ To publish a new write-up:
 2. Or use the built-in **Publish New Article** uploader available in your local dashboard at `/profile/`.
 
 Happy writing!
+x
